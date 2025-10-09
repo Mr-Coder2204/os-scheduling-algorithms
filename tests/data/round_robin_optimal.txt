@@ -1,0 +1,8 @@
+# Round Robin Optimal Test - Processes that benefit from time slicing
+# Format: ProcessID ArrivalTime BurstTime Priority
+P1 0 8 3
+P2 0 6 2
+P3 0 4 1
+P4 1 10 4
+P5 2 2 5
+P6 3 12 6

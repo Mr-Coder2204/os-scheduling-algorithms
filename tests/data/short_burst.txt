@@ -1,0 +1,12 @@
+# Short Burst Scenario - Many quick processes
+# Format: ProcessID ArrivalTime BurstTime Priority
+P1 0 1 3
+P2 0 2 1
+P3 1 1 2
+P4 1 3 4
+P5 2 1 1
+P6 3 2 5
+P7 4 1 2
+P8 5 2 3
+P9 6 1 4
+P10 7 1 1

@@ -1,0 +1,36 @@
+======================================================================
+COMPARISON REPORT: Basic mixed workload test
+======================================================================
+
+Algorithm: First Come First Serve
+----------------------------------------
+  Average Waiting Time: 7.60
+  Average Turnaround Time: 11.40
+  CPU Utilization: 100.00%
+
+Algorithm: Shortest Job First
+----------------------------------------
+  Average Waiting Time: 7.40
+  Average Turnaround Time: 11.20
+  CPU Utilization: 100.00%
+
+Algorithm: Priority Scheduling
+----------------------------------------
+  Average Waiting Time: 9.00
+  Average Turnaround Time: 12.80
+  CPU Utilization: 100.00%
+
+Algorithm: Round Robin (Time Quantum=2)
+----------------------------------------
+  Average Waiting Time: 7.80
+  Average Turnaround Time: 11.60
+  CPU Utilization: 82.61%
+
+======================================================================
+Analysis Summary:
+======================================================================
+
+🏆 Best Average Waiting Time: First Come First Serve (7.60)
+🏆 Best Average Turnaround Time: First Come First Serve (11.40)
+🏆 Best CPU Utilization: First Come First Serve (100.00%)
+

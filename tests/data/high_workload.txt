@@ -1,0 +1,12 @@
+# High Workload Scenario - Heavy CPU usage with many processes
+# Format: ProcessID ArrivalTime BurstTime Priority
+P1 0 15 2
+P2 0 20 1
+P3 1 8 3
+P4 2 12 4
+P5 3 6 5
+P6 4 25 1
+P7 5 3 6
+P8 6 18 2
+P9 7 4 7
+P10 8 10 3

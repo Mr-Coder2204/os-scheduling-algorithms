@@ -1,0 +1,30 @@
+📖 Loading test scenario from: tests/data/high_workload.txt
+✅ Loaded 10 processes successfully
+
+📊 Process Set:
+   Process │ Arrival │ Burst │ Priority
+   ────────┼─────────┼───────┼─────────
+   P1      │   0     │  15   │    2   
+   P2      │   0     │  20   │    1   
+   P3      │   1     │  8    │    3   
+   P4      │   2     │  12   │    4   
+   P5      │   3     │  6    │    5   
+   P6      │   4     │  25   │    1   
+   P7      │   5     │  3    │    6   
+   P8      │   6     │  18   │    2   
+   P9      │   7     │  4    │    7   
+   P10     │   8     │  10   │    3   
+
+📋 Test Scenario Description:
+
+🔄 Running Round Robin algorithm...
+
+
+Gantt Chart:
+| P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 | P10 | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 | P10 | P1 | P2 | P3 | P4 | P5 | P6 | P8 | P10 | P1 | P2 | P3 | P4 | P6 | P8 | P10 | P1 | P2 | P4 | P6 | P8 | P10 | P1 | P2 | P4 | P6 | P8 | P1 | P2 | P6 | P8 | P1 | P2 | P6 | P8 | P2 | P6 | P8 | P2 | P6 | P6 | P6 | P6 |
+8    1010    1212    1414    1616    1818    2020    2222    2424    2626    2828    3030    3232    3434    3636    3838    4040    4141    4343    4545    4747    4949    5151    5353    5555    5757    5959    6161    6363    6565    6767    6969    7171    7373    7575    7777    7979    8181    8383    8585    8787    8989    9191    9393    9595    9797    9999    101101    103103    105105    107107    108108    110110    112112    114114    116116    118118    120120    122122    124124    126126    128128    129
+
+Analytics:
+  Average Waiting Time: 71.80
+  Average Turnaround Time: 83.90
+  CPU Utilization: 93.80%

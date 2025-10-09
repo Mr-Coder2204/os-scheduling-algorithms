@@ -1,0 +1,30 @@
+📖 Loading test scenario from: tests/data/high_workload.txt
+✅ Loaded 10 processes successfully
+
+📊 Process Set:
+   Process │ Arrival │ Burst │ Priority
+   ────────┼─────────┼───────┼─────────
+   P1      │   0     │  15   │    2   
+   P2      │   0     │  20   │    1   
+   P3      │   1     │  8    │    3   
+   P4      │   2     │  12   │    4   
+   P5      │   3     │  6    │    5   
+   P6      │   4     │  25   │    1   
+   P7      │   5     │  3    │    6   
+   P8      │   6     │  18   │    2   
+   P9      │   7     │  4    │    7   
+   P10     │   8     │  10   │    3   
+
+📋 Test Scenario Description:
+
+🔄 Running Shortest Job First (SJF) algorithm...
+
+
+Gantt Chart:
+| P1 | P7 | P9 | P5 | P3 | P10 | P4 | P8 | P2 | P6 |
+0    1515    1818    2222    2828    3636    4646    5858    7676    9696    121
+
+Analytics:
+  Average Waiting Time: 35.90
+  Average Turnaround Time: 48.00
+  CPU Utilization: 100.00%

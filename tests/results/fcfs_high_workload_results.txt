@@ -1,0 +1,30 @@
+📖 Loading test scenario from: tests/data/high_workload.txt
+✅ Loaded 10 processes successfully
+
+📊 Process Set:
+   Process │ Arrival │ Burst │ Priority
+   ────────┼─────────┼───────┼─────────
+   P1      │   0     │  15   │    2   
+   P2      │   0     │  20   │    1   
+   P3      │   1     │  8    │    3   
+   P4      │   2     │  12   │    4   
+   P5      │   3     │  6    │    5   
+   P6      │   4     │  25   │    1   
+   P7      │   5     │  3    │    6   
+   P8      │   6     │  18   │    2   
+   P9      │   7     │  4    │    7   
+   P10     │   8     │  10   │    3   
+
+📋 Test Scenario Description:
+
+🔄 Running First Come First Serve (FCFS) algorithm...
+
+
+Gantt Chart:
+| P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 | P10 |
+0    1515    3535    4343    5555    6161    8686    8989    107107    111111    121
+
+Analytics:
+  Average Waiting Time: 56.60
+  Average Turnaround Time: 68.70
+  CPU Utilization: 100.00%

@@ -1,0 +1,30 @@
+📖 Loading test scenario from: tests/data/short_burst.txt
+✅ Loaded 10 processes successfully
+
+📊 Process Set:
+   Process │ Arrival │ Burst │ Priority
+   ────────┼─────────┼───────┼─────────
+   P1      │   0     │  1    │    3   
+   P2      │   0     │  2    │    1   
+   P3      │   1     │  1    │    2   
+   P4      │   1     │  3    │    4   
+   P5      │   2     │  1    │    1   
+   P6      │   3     │  2    │    5   
+   P7      │   4     │  1    │    2   
+   P8      │   5     │  2    │    3   
+   P9      │   6     │  1    │    4   
+   P10     │   7     │  1    │    1   
+
+📋 Test Scenario Description:
+
+🔄 Running Priority Scheduling algorithm...
+
+
+Gantt Chart:
+| P2 | P5 | P3 | P7 | P1 | P8 | P10 | P4 | P9 | P6 |
+0    22    33    44    55    66    88    99    1212    1313    15
+
+Analytics:
+  Average Waiting Time: 3.30
+  Average Turnaround Time: 4.80
+  CPU Utilization: 100.00%

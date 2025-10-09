@@ -1,0 +1,36 @@
+======================================================================
+COMPARISON REPORT: High workload with many processes
+======================================================================
+
+Algorithm: First Come First Serve
+----------------------------------------
+  Average Waiting Time: 56.60
+  Average Turnaround Time: 68.70
+  CPU Utilization: 100.00%
+
+Algorithm: Shortest Job First
+----------------------------------------
+  Average Waiting Time: 35.90
+  Average Turnaround Time: 48.00
+  CPU Utilization: 100.00%
+
+Algorithm: Priority Scheduling
+----------------------------------------
+  Average Waiting Time: 68.80
+  Average Turnaround Time: 80.90
+  CPU Utilization: 100.00%
+
+Algorithm: Round Robin (Time Quantum=2)
+----------------------------------------
+  Average Waiting Time: 71.80
+  Average Turnaround Time: 83.90
+  CPU Utilization: 93.80%
+
+======================================================================
+Analysis Summary:
+======================================================================
+
+🏆 Best Average Waiting Time: First Come First Serve (56.60)
+🏆 Best Average Turnaround Time: First Come First Serve (68.70)
+🏆 Best CPU Utilization: First Come First Serve (100.00%)
+

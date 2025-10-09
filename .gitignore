@@ -1,0 +1,63 @@
+# Build artifacts
+build/
+*.o
+*.out
+*.exe
+
+# Compiled executables
+scheduler
+main
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS generated files
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Debug information
+*.dSYM/
+*.pdb
+
+# Memory profiling
+vgcore.*
+core.*
+
+# Static analysis
+*.gcov
+*.gcda
+*.gcno
+
+# Documentation build outputs
+docs/_build/
+docs/html/
+docs/latex/
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+
+# Local configuration
+config.local
+.env
+.env.local
+
+# Test outputs
+test_results/
+test_output/
+
+# Backup files
+*.bak
+*.backup
+*~

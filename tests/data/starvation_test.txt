@@ -1,0 +1,12 @@
+# Starvation Test - Low priority processes with high priority arrivals
+# Format: ProcessID ArrivalTime BurstTime Priority
+P1 0 20 10
+P2 1 1 1
+P3 2 1 1
+P4 3 1 1
+P5 4 1 1
+P6 5 15 9
+P7 6 1 2
+P8 7 1 2
+P9 8 10 8
+P10 9 1 1

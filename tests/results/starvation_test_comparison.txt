@@ -1,0 +1,36 @@
+======================================================================
+COMPARISON REPORT: Low priority process starvation test
+======================================================================
+
+Algorithm: First Come First Serve
+----------------------------------------
+  Average Waiting Time: 23.60
+  Average Turnaround Time: 28.80
+  CPU Utilization: 100.00%
+
+Algorithm: Shortest Job First
+----------------------------------------
+  Average Waiting Time: 18.00
+  Average Turnaround Time: 23.20
+  CPU Utilization: 100.00%
+
+Algorithm: Priority Scheduling
+----------------------------------------
+  Average Waiting Time: 18.00
+  Average Turnaround Time: 23.20
+  CPU Utilization: 100.00%
+
+Algorithm: Round Robin (Time Quantum=2)
+----------------------------------------
+  Average Waiting Time: 18.00
+  Average Turnaround Time: 23.20
+  CPU Utilization: 85.25%
+
+======================================================================
+Analysis Summary:
+======================================================================
+
+🏆 Best Average Waiting Time: First Come First Serve (23.60)
+🏆 Best Average Turnaround Time: First Come First Serve (28.80)
+🏆 Best CPU Utilization: First Come First Serve (100.00%)
+

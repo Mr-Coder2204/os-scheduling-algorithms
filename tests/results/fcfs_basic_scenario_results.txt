@@ -1,0 +1,25 @@
+📖 Loading test scenario from: tests/data/basic_scenario.txt
+✅ Loaded 5 processes successfully
+
+📊 Process Set:
+   Process │ Arrival │ Burst │ Priority
+   ────────┼─────────┼───────┼─────────
+   P1      │   0     │  10   │    3   
+   P2      │   1     │  1    │    1   
+   P3      │   2     │  2    │    4   
+   P4      │   3     │  1    │    5   
+   P5      │   4     │  5    │    2   
+
+📋 Test Scenario Description:
+
+🔄 Running First Come First Serve (FCFS) algorithm...
+
+
+Gantt Chart:
+| P1 | P2 | P3 | P4 | P5 |
+0    1010    1111    1313    1414    19
+
+Analytics:
+  Average Waiting Time: 7.60
+  Average Turnaround Time: 11.40
+  CPU Utilization: 100.00%
