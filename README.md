@@ -49,7 +49,7 @@ make          # Build the project
 make test
 
 # OR run comprehensive test script
-./run/simple_test.sh
+./run/test.sh
 ```
 
 ## Project Structure
@@ -112,7 +112,7 @@ P3 2 2 4
 - Solution: Run `make` to build the project first
 
 **Problem: Permission denied**  
-- Solution: Run `chmod +x run/simple_test.sh`
+- Solution: Run `chmod +x run/test.sh`
 
 **Problem: Cannot open file**
 - Solution: Check if test file exists in `tests/` directory
@@ -123,12 +123,12 @@ P3 2 2 4
 make                    # Build project
 make clean             # Remove compiled files  
 make test              # Run basic tests
-./run/simple_test.sh   # Run all algorithms comparison
+./run/test.sh   # Run all algorithms comparison
 ```
 
 ## Sample Output with Separators
 
-When you run `./run/simple_test.sh`, you'll see output like this:
+When you run `./run/test.sh`, you'll see output like this:
 
 ```
 Testing CPU Scheduling Algorithms

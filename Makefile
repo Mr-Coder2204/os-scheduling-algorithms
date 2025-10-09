@@ -1,4 +1,4 @@
-# Simple Makefile for CPU Scheduling project
+#  Makefile for CPU Scheduling project
 CC=gcc
 CFLAGS=-Wall
 
