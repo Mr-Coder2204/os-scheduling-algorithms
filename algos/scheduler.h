@@ -1,32 +1,26 @@
 #ifndef SCHEDULER_H
 #define SCHEDULER_H
 
-// Process structure
+// Process structure - holds info about each process
 typedef struct {
-    char process_id[10];
-    int arrival_time;
-    int burst_time;
-    int priority;
-    int remaining_time;
+    char id[10];    // process name like P1, P2
+    int arr;        // arrival time
+    int burst;      // burst time (CPU time needed)
+    int prio;       // priority (lower number = higher priority)
+    int rem;        // remaining time (for round robin)
 } Process;
 
-// Gantt chart entry
+// Gantt chart entry - represents one execution block
 typedef struct {
-    char process_id[10];
-    int start_time;
-    int end_time;
-} GanttChartEntry;
+    char id[10];    // which process is running
+    int start;      // start time
+    int end;        // end time
+} Gantt;
 
-// Function prototypes
-void fcfs_scheduling(Process *processes, int num_processes, GanttChartEntry *gantt_chart, int *gantt_size);
-void sjf_scheduling(Process *processes, int num_processes, GanttChartEntry *gantt_chart, int *gantt_size);
-void priority_scheduling(Process *processes, int num_processes, GanttChartEntry *gantt_chart, int *gantt_size);
-void round_robin_scheduling(Process *processes, int num_processes, int time_quantum, GanttChartEntry *gantt_chart, int *gantt_size);
-void plot_gantt_chart(GanttChartEntry *gantt_chart, int gantt_size);
-void calculate_analytics(Process *processes, int num_processes, GanttChartEntry *gantt_chart, int gantt_size);
-
-// File I/O functions
-int load_processes_from_file(const char *filename, Process *processes, int max_processes);
-void print_test_file_info(const char *filename);
+// Algorithm functions
+void fcfs(Process *p, int n, Gantt *g, int *size);      // First Come First Serve
+void sjf(Process *p, int n, Gantt *g, int *size);       // Shortest Job First
+void priority(Process *p, int n, Gantt *g, int *size);  // Priority Scheduling
+void rr(Process *p, int n, int q, Gantt *g, int *size); // Round Robin
 
 #endif
