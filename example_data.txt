@@ -1,0 +1,26 @@
+# Example Process Data for CPU Scheduling Simulator
+# Format: ProcessName ArrivalTime BurstTime Priority
+
+# Example 1: Basic FCFS Example
+P1 0 5 1
+P2 1 3 2
+P3 2 8 3
+P4 3 6 4
+
+# Example 2: SJF Example
+P1 0 6 1
+P2 2 8 2
+P3 5 7 3
+P4 9 3 4
+
+# Example 3: Priority Scheduling Example
+P1 0 4 2
+P2 1 2 1
+P3 2 6 3
+P4 3 3 1
+
+# Example 4: Round Robin Example
+P1 0 5 1
+P2 1 3 2
+P3 2 4 3
+P4 3 2 4
